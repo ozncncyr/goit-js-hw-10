@@ -1,0 +1,34 @@
+.formSnackbar{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /*  */
+    gap: 20px;
+    margin-top: 48px;
+
+}
+
+.snackbarBtn{
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    color: white;
+    transition: all 0.35s;
+  }
+  .snackbarBtn:hover{
+    background-color: #646cff;
+  }
+  .snackbarBtn:focus,
+  .snackbarBtn:focus-visible{
+    outline: 4px auto -webkit-focus-ring-color;
+}
+.snackbarBtn:disabled{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
